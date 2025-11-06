@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.javaapp.controllers.TheaterController">
+    <!-- Tabela z danymi kin -->
+    <TableView fx:id="theaterTable" prefHeight="400" prefWidth="600">
+        <columns>
+            <TableColumn text="Theater ID" fx:id="colTheaterId" />
+            <TableColumn text="Theater Name" fx:id="colTheaterName" />
+            <TableColumn text="Capacity" fx:id="colCapacity" />
+        </columns>
+    </TableView>
+    <!-- Przycisk do zamknięcia okna -->
+    <Button text="Close" onAction="#onClose" />
+</VBox>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.javaapp.controllers.RepertoireController">
+    <!-- Nagłówek -->
+    <Label text="Show Repertoire" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+    <!-- Tabela z listą seansów -->
+    <TableView fx:id="showtimeTable" prefHeight="200" prefWidth="600">
+        <columns>
+            <TableColumn text="Showtime ID" fx:id="colShowtimeId" />
+            <TableColumn text="Movie Title" fx:id="colMovieTitle" />
+            <TableColumn text="Theater Name" fx:id="colTheaterName" />
+            <TableColumn text="Time of Show" fx:id="colTimeOfShow" />
+        </columns>
+    </TableView>
+
+    <!-- Przycisk do zamknięcia okna -->
+    <Button text="Close" onAction="#onClose" />
+</VBox>

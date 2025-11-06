@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.javaapp.controllers.ShowUsersController"
+      alignment="CENTER" spacing="10">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20" />
+    </padding>
+    <TableView fx:id="usersTable" prefWidth="600">
+        <columns>
+            <TableColumn text="User ID" fx:id="colUserId" />
+            <TableColumn text="First Name" fx:id="colFirstName" />
+            <TableColumn text="Last Name" fx:id="colLastName" />
+            <TableColumn text="Email" fx:id="colEmail" />
+            <TableColumn text="Phone" fx:id="colPhone" />
+        </columns>
+    </TableView>
+</VBox>
